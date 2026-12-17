@@ -5,6 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: sed -i 's/StartEllipsis/Ellipsis/g' app/src/main/java/com/qindialer/app/ui/components/CollapsibleDialpad.kt app/src/main/java/com/qindialer/app/ui/screens/InCallScreen.kt
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
