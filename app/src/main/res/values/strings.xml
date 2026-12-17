@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">טלפון</string>
+    <string name="channel_incoming_calls">שיחות נכנסות</string>
+    <string name="channel_ongoing_calls">שיחה פעילה</string>
+</resources>
